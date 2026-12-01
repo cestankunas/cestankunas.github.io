@@ -15,3 +15,9 @@
   - https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/
   - Idea central: ser más ambicioso en cuatro ejes: Velocidad, Altitud, Profundidad y Rango.
   - Un artículo, no un curso. Se lee rápido y no necesita esperar al curso de Google.
+
+## Fuentes por leer y destilar
+
+- [ ] Post de @hanakoxbt: https://x.com/hanakoxbt/status/2091515787366306154
+  - No se pudo abrir desde la sesión en la nube (x.com sin acceso). Pegar el texto o leerlo desde Claude Code en la PC.
+  - Al leerlo: destilar en `conocimiento/` y registrar en `diario/`.
