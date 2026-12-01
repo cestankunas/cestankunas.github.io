@@ -1,20 +1,22 @@
-# Base de conocimiento: agentes y software factory
+# Conocimiento: agentes y software factory
 
 Índice de lo recopilado. Cada archivo es un resumen destilado, pensado para dárselo a un agente o a un "board" de agentes asesores.
 
-## Archivos
+## Archivos (en esta carpeta)
 
 | Archivo | Qué contiene |
 |---|---|
 | `harness-principios.md` | Cómo hacer fiable a un agente sin cambiar el modelo: 3 preguntas de diagnóstico y 7 fallos con arreglo |
 | `harness-checklist.md` | Checklist de 10 puntos y plantillas de contrato y de progreso |
 | `criterio-humano.md` | Cómo mantener el criterio propio cuando los agentes hacen el trabajo |
+| `ambicion.md` | Cómo ser más ambicioso: velocidad, altitud, profundidad y rango |
+| `recursos-diseno.md` | Recursos de diseño (sin verificar) |
 
 ## Fuentes procesadas
 
 - Harness Engineering (@0xTrackmind, 21 nov 2026): leído y resumido.
 - Critical thinking when agents do the work (Addy Osmani, 3 nov 2026): leído y resumido.
-- How to be more ambitious (Felix Rieseberg, 13 oct 2026): leído, **aún sin destilar**. Idea central: ambición en Velocidad, Altitud, Profundidad y Rango.
+- How to be more ambitious (Felix Rieseberg, 13 oct 2026): leído y resumido en `ambicion.md`.
 
 ## Fuentes pendientes
 
@@ -22,4 +24,4 @@
 - Curso gratis AI Engineering from Scratch (aiengineeringfromscratch.com). Después del curso de soporte de Google.
 - Recursos de diseño para el agente de diseño: scrolltide.co, scrollshaders.com, footer.design, cta.gallery, styles.refero.design, aitmpl.com (no verificados).
 
-Lista viva y privada: documento "Pendientes" en Google Docs.
+Lista viva y privada: documento "Pendientes" en Google Docs (https://docs.google.com/document/d/1tsgqcCC2VH3K4U4Gfs_cpnkioFNlACw7h9wyCOmkQp4/edit). Copia local en `diario/pendientes.md`.
