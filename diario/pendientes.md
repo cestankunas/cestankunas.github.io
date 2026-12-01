@@ -18,6 +18,6 @@
 
 ## Fuentes por leer y destilar
 
-- [ ] Post de @hanakoxbt: https://x.com/hanakoxbt/status/2091515787366306154
+- [x] (leído y destilado en conocimiento/loops-y-grafos.md) Post de @hanakoxbt: https://x.com/hanakoxbt/status/2091515787366306154
   - No se pudo abrir desde la sesión en la nube (x.com sin acceso). Pegar el texto o leerlo desde Claude Code en la PC.
   - Al leerlo: destilar en `conocimiento/` y registrar en `diario/`.

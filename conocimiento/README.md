@@ -10,11 +10,13 @@
 | `harness-checklist.md` | Checklist de 10 puntos y plantillas de contrato y de progreso |
 | `criterio-humano.md` | Cómo mantener el criterio propio cuando los agentes hacen el trabajo |
 | `ambicion.md` | Cómo ser más ambicioso: velocidad, altitud, profundidad y rango |
+| `loops-y-grafos.md` | Loops (chequeos que pueden fallar) y grafos (forma del trabajo) para dejar de vigilar a los agentes |
 | `recursos-diseno.md` | Recursos de diseño (sin verificar) |
 
 ## Fuentes procesadas
 
 - Harness Engineering (@0xTrackmind, 21 nov 2026): leído y resumido.
+- Loops and Graphs (@hanakoxbt, 23 ago): leído y resumido en `loops-y-grafos.md`. Su curso (agent-layers.vercel.app) sin verificar.
 - Critical thinking when agents do the work (Addy Osmani, 3 nov 2026): leído y resumido.
 - How to be more ambitious (Felix Rieseberg, 13 oct 2026): leído y resumido en `ambicion.md`.
 
