@@ -26,3 +26,8 @@
   - No se pudo abrir desde la nube. Desde la PC: ver dónde está alojado; si es público, bajar solo subtítulos (yt-dlp) y destilar por temas en `conocimiento/curso-claude/`, con una línea por archivo en `conocimiento/index.md`. Si es de pago, guardar solo apuntes propios y el enlace.
 - [ ] Enlace de LinkedIn (tomar como input): https://lnkd.in/p/d6E26T-9
   - No se pudo abrir desde la nube (lnkd.in sin acceso). Pegar el texto o abrirlo desde Claude Code en la PC y destilarlo en `conocimiento/`.
+
+- [ ] Video de negocio basado en un libro de Alex Hormozi: https://www.youtube.com/watch?v=ppO8lrrKEpk
+  - Objetivo: reforzar el área de negocio y de venta del board (crear `asesor-negocio` con este contenido).
+  - Desde la PC: `herramientas/youtube-a-texto.sh "https://www.youtube.com/watch?v=ppO8lrrKEpk" hormozi-video`
+  - Después: pedir a Claude Code que destile `fuentes-crudas/hormozi-video/*.txt` por temas en `conocimiento/negocio-hormozi.md` y cree `.claude/agents/asesor-negocio.md`. Anotar qué título del libro es (no lo sé).
