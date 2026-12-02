@@ -21,3 +21,8 @@
 - [x] (leído y destilado en conocimiento/loops-y-grafos.md) Post de @hanakoxbt: https://x.com/hanakoxbt/status/2091515787366306154
   - No se pudo abrir desde la sesión en la nube (x.com sin acceso). Pegar el texto o leerlo desde Claude Code en la PC.
   - Al leerlo: destilar en `conocimiento/` y registrar en `diario/`.
+
+- [ ] Curso completo de 5 h de Claude: https://x.com/maarcoofdezz/status/2127518694246932889
+  - No se pudo abrir desde la nube. Desde la PC: ver dónde está alojado; si es público, bajar solo subtítulos (yt-dlp) y destilar por temas en `conocimiento/curso-claude/`, con una línea por archivo en `conocimiento/index.md`. Si es de pago, guardar solo apuntes propios y el enlace.
+- [ ] Enlace de LinkedIn (tomar como input): https://lnkd.in/p/d6E26T-9
+  - No se pudo abrir desde la nube (lnkd.in sin acceso). Pegar el texto o abrirlo desde Claude Code en la PC y destilarlo en `conocimiento/`.
