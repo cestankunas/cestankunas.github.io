@@ -36,3 +36,7 @@
   - How the Claude Code team thinks about verification (16 nov 2026), el más útil para el board: https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/ (claude.dev no es accesible desde la nube; leer desde la PC o pegar el texto).
   - Using a "chaos loop" to harden the Claude Docs launch (17 nov 2026): https://claude.dev/blog/chaos-loop-claude-docs-launch/
   - The enterprise guide to securing coding agents (23 nov 2026): https://claude.com/es/resources/articles/enterprise-guide-to-securing-coding-agents (accesible desde la nube).
+
+- [ ] Sitios de diseño para IA (material para armar páginas nuevas): https://x.com/sammyrusso03/status/2128872605180404081
+  - No se pudo abrir desde la nube (x.com sin acceso). Pegar la lista de sitios, o leer el post desde la PC.
+  - Al tenerlos: sumarlos a `conocimiento/recursos-diseno.md` (marcando "sin verificar" hasta abrir cada uno) y a su línea del índice.
