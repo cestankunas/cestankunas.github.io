@@ -10,5 +10,5 @@ Una línea por archivo: nombre | temas | para qué sirve. Léelo primero y abre 
 - criterio-humano.md | pensamiento crítico, delegar vs rendirse, verificación | no perder el criterio cuando los agentes hacen el trabajo
 - ambicion.md | velocidad, altitud, profundidad, rango | pedirle más ambición a la IA
 - grafo-de-conocimiento.md | router, índice, nodos, aristas, memoria | organizar el conocimiento para que un agente lo recorra barato
-- recursos-diseno.md | galerías y componentes de diseño (sin verificar) | alimentar al agente de diseño
+- recursos-diseno.md | 10 repos de skills de diseño (verificados en GitHub) y sitios de inspiración (sin verificar) | alimentar al agente de diseño al armar páginas
 - README.md | fuentes procesadas y pendientes | ver qué falta por destilar

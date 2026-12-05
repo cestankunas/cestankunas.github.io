@@ -15,7 +15,7 @@
 | `agentes-siempre-activos.md` | Arquitectura de agentes que corren solos: inbox, timers, memoria, permisos, outbox |
 | `grafo-de-conocimiento.md` | Router, índice, nodos y aristas para que un agente recorra el conocimiento barato |
 | `index.md` | Índice de una línea por archivo: léelo primero |
-| `recursos-diseno.md` | Recursos de diseño (sin verificar) |
+| `recursos-diseno.md` | 10 repos de skills de diseño y sitios de inspiración |
 
 ## Fuentes procesadas
 
