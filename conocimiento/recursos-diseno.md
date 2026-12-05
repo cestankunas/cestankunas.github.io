@@ -20,7 +20,7 @@ Fuente: un post con "10 repositorios de GitHub para que tus webs dejen de parece
 | 10 | `google-labs-code/stitch-skills` | ~17K | Skills de Google para usar con el servidor MCP de Stitch | Generar interfaces y extraer sistemas de diseño |
 
 **Notas:**
-- El post dice que suman casi 640.000 estrellas. Las cifras que vi suman algo menos de 600.000 hoy; no es un error grave, pero muestra que el número del post no es exacto.
+- El post dice que suman casi 640.000 estrellas. Con las cifras que vi hoy suman unas 650.000, así que el número del post coincide a grandes rasgos y solo está algo desactualizado.
 - Falta confirmar la licencia de nueve de los diez repositorios. Revísala antes de copiar código a un proyecto comercial.
 - Muchos de estos repos instalan skills que el agente ejecuta o lee. **Lee el contenido de una skill antes de instalarla**, igual que cualquier código ajeno.
 - El post y las estrellas son marketing. No hay medición de que mejoren los resultados. Pruébalos con una página real y compara.
