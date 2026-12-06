@@ -40,3 +40,7 @@
 - [ ] Sitios de diseño para IA (material para armar páginas nuevas): https://x.com/sammyrusso03/status/2128872605180404081
   - No se pudo abrir desde la nube (x.com sin acceso). Pegar la lista de sitios, o leer el post desde la PC.
   - Al tenerlos: sumarlos a `conocimiento/recursos-diseno.md` (marcando "sin verificar" hasta abrir cada uno) y a su línea del índice.
+
+- [ ] Bases de ciberseguridad (post de @ecapridev): https://x.com/ecapridev/status/2129283987734704506
+  - No se pudo abrir desde la nube (x.com sin acceso). Pegar el texto, o leerlo desde la PC.
+  - Al tenerlo: destilar en `conocimiento/ciberseguridad.md`, añadir su línea al índice y considerar un `asesor-seguridad`.
