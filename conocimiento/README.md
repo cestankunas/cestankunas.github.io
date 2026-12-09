@@ -15,6 +15,7 @@
 | `agentes-siempre-activos.md` | Arquitectura de agentes que corren solos: inbox, timers, memoria, permisos, outbox |
 | `grafo-de-conocimiento.md` | Router, índice, nodos y aristas para que un agente recorra el conocimiento barato |
 | `index.md` | Índice de una línea por archivo: léelo primero |
+| `reset-de-vida-dan-koe.md` | Protocolo de 1 día: anti-visión, visión, preguntas durante el día, metas 1 año/1 mes/diario |
 | `recursos-diseno.md` | 10 repos de skills de diseño y sitios de inspiración |
 
 ## Fuentes procesadas
@@ -26,6 +27,7 @@
 - Graph Engineering (@unicodef1wn, 24 jul): leído y resumido en `grafo-de-conocimiento.md`. Cifras de ahorro sin verificar.
 - Critical thinking when agents do the work (Addy Osmani, 3 nov 2026): leído y resumido.
 - How to be more ambitious (Felix Rieseberg, 13 oct 2026): leído y resumido en `ambicion.md`.
+- How to fix your entire life in 1 day (Dan Koe, X): pegado por mí y resumido en `reset-de-vida-dan-koe.md`. Opinión de autor, sin verificar.
 
 ## Fuentes pendientes
 
